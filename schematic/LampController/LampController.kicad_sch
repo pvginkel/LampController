@@ -2006,6 +2006,105 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Switch:SW_Push"
 			(pin_numbers
 				(hide yes)
@@ -3118,12 +3217,12 @@
 		(uuid "0b52bc15-293d-4ecd-a1b5-6dea3ed3b199")
 	)
 	(no_connect
-		(at 57.15 135.89)
-		(uuid "165a5844-ff5a-47f5-a30b-b583d71e5d78")
-	)
-	(no_connect
 		(at 34.29 128.27)
 		(uuid "231bab2b-eb4f-4021-a0f3-d295c10d8fef")
+	)
+	(no_connect
+		(at 57.15 140.97)
+		(uuid "2db408e6-ff83-40ff-80cf-74f6121819e8")
 	)
 	(no_connect
 		(at 34.29 133.35)
@@ -3134,16 +3233,16 @@
 		(uuid "7c38c72e-2463-4de8-a964-175e708cbe90")
 	)
 	(no_connect
-		(at 57.15 138.43)
-		(uuid "8b906946-1b28-4d8d-ab5d-bebdcc4bd263")
-	)
-	(no_connect
-		(at 57.15 140.97)
-		(uuid "c2b12477-9645-4fcf-9601-b89113f08ff0")
+		(at 57.15 146.05)
+		(uuid "a4c76309-1739-4f3a-bf0b-97f45b430116")
 	)
 	(no_connect
 		(at 57.15 128.27)
 		(uuid "cbb21453-9050-4f5e-9958-7a0ae1a1695b")
+	)
+	(no_connect
+		(at 57.15 143.51)
+		(uuid "d61d4461-72dd-4181-8a73-a0f0e783843b")
 	)
 	(no_connect
 		(at 34.29 125.73)
@@ -3186,6 +3285,16 @@
 			(type default)
 		)
 		(uuid "09a3261d-6433-4b63-b1fc-aa0397b003dd")
+	)
+	(wire
+		(pts
+			(xy 240.03 30.48) (xy 251.46 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a5656a9-ec11-4770-923c-6c505ace51ab")
 	)
 	(wire
 		(pts
@@ -3339,6 +3448,16 @@
 	)
 	(wire
 		(pts
+			(xy 62.23 138.43) (xy 57.15 138.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d37099b-e02e-477f-94cf-b909be008da6")
+	)
+	(wire
+		(pts
 			(xy 232.41 38.1) (xy 232.41 33.02)
 		)
 		(stroke
@@ -3356,16 +3475,6 @@
 			(type default)
 		)
 		(uuid "39ef306d-20b1-4eee-aaee-37a4f5017886")
-	)
-	(wire
-		(pts
-			(xy 251.46 30.48) (xy 248.92 30.48)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c00f0f0-54fe-4a45-b272-2b25ed30b92d")
 	)
 	(wire
 		(pts
@@ -3396,6 +3505,16 @@
 			(type default)
 		)
 		(uuid "4632ef75-8fde-4e56-b325-85778016a6ab")
+	)
+	(wire
+		(pts
+			(xy 62.23 135.89) (xy 57.15 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "469e5937-e2be-4ef8-a6ec-1303ca606e83")
 	)
 	(wire
 		(pts
@@ -3549,7 +3668,7 @@
 	)
 	(wire
 		(pts
-			(xy 248.92 30.48) (xy 248.92 27.94)
+			(xy 240.03 30.48) (xy 240.03 27.94)
 		)
 		(stroke
 			(width 0)
@@ -3959,16 +4078,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 146.05) (xy 57.15 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dca3e51e-033d-45c9-b504-0fb0d93a5302")
-	)
-	(wire
-		(pts
 			(xy 232.41 66.04) (xy 248.92 66.04)
 		)
 		(stroke
@@ -4016,16 +4125,6 @@
 			(type default)
 		)
 		(uuid "ea7905d4-05f6-4186-bedd-7d40e163a7e8")
-	)
-	(wire
-		(pts
-			(xy 62.23 143.51) (xy 57.15 143.51)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ebe35f98-6c8c-48fd-bc7e-d91efb78b5d8")
 	)
 	(wire
 		(pts
@@ -4081,19 +4180,19 @@
 			)
 		)
 	)
-	(global_label "LED_1_C"
+	(global_label "LED_2_C"
 		(shape input)
-		(at 99.06 73.66 180)
+		(at 62.23 138.43 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right)
+			(justify left)
 		)
-		(uuid "12c3713e-76dd-4b17-a7b9-e8f89fe98dc0")
+		(uuid "07b2e0dd-7dfa-4210-97b7-e9b447f030cd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.213 73.66 0)
+			(at 73.077 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4101,7 +4200,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 	)
@@ -4129,6 +4228,30 @@
 			)
 		)
 	)
+	(global_label "LED_1_C"
+		(shape input)
+		(at 62.23 133.35 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "20160483-f14d-4075-9d7d-73304dd719f1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.077 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(global_label "POWER_L"
 		(shape input)
 		(at 139.7 134.62 180)
@@ -4153,9 +4276,9 @@
 			)
 		)
 	)
-	(global_label "LED_1_W"
+	(global_label "LED_2_W"
 		(shape input)
-		(at 62.23 133.35 0)
+		(at 62.23 135.89 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4163,9 +4286,9 @@
 			)
 			(justify left)
 		)
-		(uuid "28bc04f4-1818-4c52-bcab-79a7d24e93fe")
+		(uuid "47561ab2-353a-4140-b113-ce4c08e29036")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.2584 133.35 0)
+			(at 73.2584 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4179,7 +4302,7 @@
 	)
 	(global_label "LED_2_W"
 		(shape input)
-		(at 200.66 43.18 180)
+		(at 200.66 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4187,9 +4310,9 @@
 			)
 			(justify right)
 		)
-		(uuid "4984b534-c9b6-446d-9417-6e2f3fe5ed32")
+		(uuid "57ba7f7b-8efa-40ef-9aee-003dc14c9002")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.6316 43.18 0)
+			(at 189.6316 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4225,6 +4348,54 @@
 			)
 		)
 	)
+	(global_label "LED_1_W"
+		(shape input)
+		(at 62.23 130.81 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "59d5917e-7106-456b-80fd-0ebf2f6f7e4f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 73.2584 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "LED_2_C"
+		(shape input)
+		(at 200.66 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "62dac1b5-30d8-410b-9c48-1be2cdb6e882")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 189.813 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
 	(global_label "POWER_N"
 		(shape input)
 		(at 39.37 33.02 0)
@@ -4249,19 +4420,19 @@
 			)
 		)
 	)
-	(global_label "LED_2_C"
+	(global_label "LED_1_W"
 		(shape input)
-		(at 62.23 143.51 0)
+		(at 99.06 73.66 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "77c6438c-3322-4843-883c-508476ab8aca")
+		(uuid "78be4b3a-7a38-49ca-9da0-48eb2a6fe23e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.077 143.51 0)
+			(at 88.0316 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4269,7 +4440,7 @@
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 	)
@@ -4294,30 +4465,6 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
-			)
-		)
-	)
-	(global_label "LED_2_C"
-		(shape input)
-		(at 200.66 73.66 180)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "7ba78f4e-a19e-4979-8b01-a52adb6cadca")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 189.813 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
 			)
 		)
 	)
@@ -4371,54 +4518,6 @@
 	)
 	(global_label "LED_1_C"
 		(shape input)
-		(at 62.23 130.81 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "a66e8d5a-1be5-49af-bc2c-54fedae8b395")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.077 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_2_W"
-		(shape input)
-		(at 62.23 146.05 0)
-		(fields_autoplaced yes)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "d9ecadb2-d4ca-4540-b986-e4367c962ec3")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 73.2584 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-	)
-	(global_label "LED_1_W"
-		(shape input)
 		(at 99.06 43.18 180)
 		(fields_autoplaced yes)
 		(effects
@@ -4427,9 +4526,9 @@
 			)
 			(justify right)
 		)
-		(uuid "e8dc218e-6b6c-4d61-87d1-10fb549cebc5")
+		(uuid "c4c016c0-f361-421e-8db9-6925beb964d4")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.0316 43.18 0)
+			(at 88.213 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4462,6 +4561,149 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 124.46 21.59) (xy 124.46 95.25) (xy 157.48 95.25) (xy 157.48 21.59)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "1d1c7336-ae1b-4170-8c7f-443d47cfe4f3")
+		)
+	)
+	(rule_area
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(polyline
+			(pts
+				(xy 226.06 21.59) (xy 226.06 95.25) (xy 259.08 95.25) (xy 259.08 21.59)
+			)
+			(stroke
+				(width 0)
+				(type dash)
+			)
+			(fill
+				(type none)
+			)
+			(uuid "7f18b55c-9e5a-4963-bf74-14d679f37d6f")
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 182.88 121.92 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0dbc7ace-8b4e-46b6-9518-27027b3b914e")
+		(property "Netclass" "High current"
+			(at 183.5785 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 74.93 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 152.4 21.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c7f5d265-d2b9-4fe4-82b5-04b1673c92bb")
+		(property "Netclass" "High current"
+			(at 153.0985 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 44.45 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+	)
+	(netclass_flag ""
+		(length 2.54)
+		(shape round)
+		(at 254 21.59 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e9c43ceb-db58-4cd4-b7a5-8f365419871d")
+		(property "Netclass" "High current"
+			(at 254.6985 19.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Component Class" ""
+			(at 146.05 1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
 			)
 		)
 	)
@@ -4782,6 +5024,82 @@
 			(project "LampController"
 				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
 					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 20.32 173.99 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0cc26846-7c93-464f-88fa-3ba4d676c009")
+		(property "Reference" "H1"
+			(at 22.86 172.7199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 22.86 175.2599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
+			(at 20.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 20.32 173.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LampController"
+				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
+					(reference "H1")
 					(unit 1)
 				)
 			)
@@ -5479,7 +5797,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 248.92 27.94 0)
+		(at 240.03 27.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5490,7 +5808,7 @@
 		(fields_autoplaced yes)
 		(uuid "411ab498-3e11-473e-9161-e7f73dc5837c")
 		(property "Reference" "#PWR011"
-			(at 248.92 31.75 0)
+			(at 240.03 31.75 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5501,7 +5819,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 248.92 22.86 0)
+			(at 240.03 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5511,7 +5829,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 248.92 27.94 0)
+			(at 240.03 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5522,7 +5840,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 248.92 27.94 0)
+			(at 240.03 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5533,7 +5851,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 248.92 27.94 0)
+			(at 240.03 27.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5879,6 +6197,82 @@
 		)
 	)
 	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 20.32 179.07 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "55917315-757b-4219-aff3-8aaebe665972")
+		(property "Reference" "H2"
+			(at 22.86 177.7999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 22.86 180.3399 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
+			(at 20.32 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 20.32 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LampController"
+				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
+					(reference "H2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 146.05 134.62 0)
 		(unit 1)
@@ -5950,6 +6344,82 @@
 			(project "LampController"
 				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
 					(reference "#FLG02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 20.32 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ce21cb2-ef82-4c5a-aba0-893c638bea12")
+		(property "Reference" "H4"
+			(at 22.86 187.9599 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 22.86 190.4999 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
+			(at 20.32 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 20.32 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LampController"
+				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
+					(reference "H4")
 					(unit 1)
 				)
 			)
@@ -7002,6 +7472,82 @@
 			(project "LampController"
 				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
 					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Mechanical:MountingHole")
+		(at 20.32 184.15 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d00de41f-71e8-4200-ba2f-bbda26375a43")
+		(property "Reference" "H3"
+			(at 22.86 182.8799 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 22.86 185.4199 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "MountingHole:MountingHole_2.7mm"
+			(at 20.32 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 20.32 184.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "LampController"
+				(path "/1897b285-8dbe-4d75-b6c7-d96588e6a59e"
+					(reference "H3")
 					(unit 1)
 				)
 			)
